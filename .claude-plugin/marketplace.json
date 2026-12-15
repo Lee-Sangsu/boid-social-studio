@@ -1,0 +1,14 @@
+{
+  "name": "boid",
+  "description": "BOID's Claude plugins.",
+  "owner": {
+    "name": "BOID"
+  },
+  "plugins": [
+    {
+      "name": "boid-studio",
+      "source": "./",
+      "description": "BOID Social Studio in Claude Code: the account's MCP connection and the skills for planning a month, writing and editing drafts, and getting carousels designed."
+    }
+  ]
+}

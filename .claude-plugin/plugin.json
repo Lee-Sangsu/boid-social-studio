@@ -1,0 +1,38 @@
+{
+  "name": "boid-studio",
+  "displayName": "BOID Social Studio",
+  "version": "0.2.0",
+  "description": "BOID Social Studio in Claude Code: the account's MCP connection and the skills for planning a month, writing and editing drafts, and getting carousels designed.",
+  "author": {
+    "name": "BOID",
+    "url": "https://socialmanage.boostlab.network/about"
+  },
+  "homepage": "https://socialmanage.boostlab.network/about",
+  "repository": "https://github.com/Lee-Sangsu/boid-social-studio",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "tiktok",
+    "social-media",
+    "content-planning",
+    "carousel"
+  ],
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://socialmanage.boostlab.network/privacy",
+  "supportUrl": "https://socialmanage.boostlab.network/support",
+  "termsOfServiceUrl": "https://socialmanage.boostlab.network/terms",
+  "documentationUrl": "https://github.com/Lee-Sangsu/boid-social-studio#readme",
+  "userConfig": {
+    "studio_url": {
+      "type": "string",
+      "title": "Studio address",
+      "description": "Where your Social Studio runs, without a trailing slash, for example https://studio.example.com. Use https: the token travels with every request. Only a Studio on this computer may use http://localhost:3003."
+    },
+    "studio_token": {
+      "type": "string",
+      "title": "Access token",
+      "description": "A token from Studio's MCP Connections page for the account you work on. It starts with boid_studio_ and lasts 30 days.",
+      "sensitive": true
+    }
+  }
+}
