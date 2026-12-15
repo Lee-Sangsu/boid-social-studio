@@ -6,8 +6,7 @@ You need a Social Studio account. Ask your BOID contact for access if you don't 
 
 ## Install
 
-1. In Studio, open **MCP Connections** for the account and create a token.
-2. Add this repository as a marketplace and install the plugin:
+1. Add this repository as a marketplace and install the plugin:
 
    ```bash
    claude plugin marketplace add Lee-Sangsu/boid-social-studio
@@ -17,13 +16,15 @@ You need a Social Studio account. Ask your BOID contact for access if you don't 
    claude plugin install boid-studio@boid
    ```
 
-3. When Claude asks, enter your Studio address and the token. The token is kept in Claude's credential store.
+2. The first time Claude uses Studio, it opens Studio's sign-in in your browser. Sign in, choose the account and press **Allow access**. In Claude Code, `/mcp` shows the connection and can sign in again.
 
-A token lasts 30 days and belongs to one account. To work on another account or renew the token, change the plugin's settings.
+The connection belongs to one account and renews itself. To work on another account, remove it under **MCP Connections** in Studio, then sign in again from `/mcp`.
 
-## Connect without the plugin
+Without the plugin, add `https://socialmanage.boostlab.network/api/mcp` as a custom connector in Claude, or run:
 
-To add Studio as a connector in Claude (custom connector) or with `claude mcp add`, use your Studio address followed by `/api/mcp`, for example `https://socialmanage.boostlab.network/api/mcp`. Claude opens Studio's sign-in, where you choose the account and press **Allow access**. No token to paste.
+```bash
+claude mcp add --transport http boid-studio https://socialmanage.boostlab.network/api/mcp
+```
 
 ## Use
 
@@ -41,7 +42,7 @@ claude --plugin-dir .
 - [Terms of Service](https://socialmanage.boostlab.network/terms)
 - [Support](https://socialmanage.boostlab.network/support)
 
-The plugin sends your requests only to the Studio address you enter, with your token. It stores nothing outside Claude's credential store.
+The plugin connects only to BOID Social Studio at socialmanage.boostlab.network. Claude keeps the sign-in in its own credential store, and you can end it any time under **MCP Connections** in Studio.
 
 ## License
 

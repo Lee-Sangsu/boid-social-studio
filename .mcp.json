@@ -2,10 +2,7 @@
   "mcpServers": {
     "boid-studio": {
       "type": "http",
-      "url": "${user_config.studio_url}/api/mcp",
-      "headers": {
-        "Authorization": "Bearer ${user_config.studio_token}"
-      }
+      "url": "https://socialmanage.boostlab.network/api/mcp"
     }
   }
 }
