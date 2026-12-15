@@ -21,6 +21,10 @@ You need a Social Studio account. Ask your BOID contact for access if you don't 
 
 A token lasts 30 days and belongs to one account. To work on another account or renew the token, change the plugin's settings.
 
+## Connect without the plugin
+
+To add Studio as a connector in Claude (custom connector) or with `claude mcp add`, use your Studio address followed by `/api/mcp`, for example `https://socialmanage.boostlab.network/api/mcp`. Claude opens Studio's sign-in, where you choose the account and press **Allow access**. No token to paste.
+
 ## Use
 
 Ask in your own words ("plan January for this account", "write the draft for the Lisbon topic"), or run a skill by name, for example `/boid-studio:write-draft`. The server also offers its prompts as commands: `write_draft`, `edit_post`, `design_carousel` and `plan_month`.
